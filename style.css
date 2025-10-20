@@ -1,0 +1,61 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.logo{
+    text-transform: uppercase;
+}
+.flex{
+    display: flex;
+}
+.pd{
+    justify-content: space-around;
+    align-items: center;
+}
+.gap{
+    gap: 50px;
+    padding-right: 200px;
+    color: rgb(115, 112, 112);
+}
+.btn{
+    color: blue;
+    border: 2px solid blue;
+    border-radius: 5px;
+    padding: 5px 20px;
+    background: white;
+}
+.lg{
+    gap: 30px;
+}
+.right{
+    text-align: right;
+    padding-left: 100px;
+    padding-bottom: 50px;
+    color: rgb(88, 87, 87);
+}
+.btn-1{
+    padding-left: 300px;
+    padding: 8px 40px;
+    border-radius: 18px;
+    border: none;
+    color: white;
+    background: rgb(32, 78, 230);
+}
+.item{
+    padding-left: 530px;
+}
+.btn-div{
+    padding-left: 430px;
+    padding-bottom: 50px;
+}
+
+.title-03{
+    font-size: 60px;
+    position: relative;
+    padding-left: 50px;
+}
+.title-02{
+    padding-left: 100px;
+}
+.color{
+    color: rgb(115, 112, 112);  
+}
